@@ -1,0 +1,23 @@
+# NEVER commit these
+.env
+*.env
+
+# Auto-generated index folders (too large for git)
+vector_store/
+bm25_index/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Model cache (downloaded automatically)
+.cache/
+*.pt
+*.bin
+
+# Streamlit cache
+.streamlit/
+
+# Eval output
+eval_results.csv
